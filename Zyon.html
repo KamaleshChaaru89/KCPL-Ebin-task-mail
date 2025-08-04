@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email UI</title>
+  <link rel="stylesheet" href="./zyon.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- Section 1 -->
+  <div class="sidebar">
+    <h1>Eric Hoffman</h1>
+    <p>principal designer</p>
+    <button class="compose">Compose</button>
+
+    <div class="menu">
+      <div class="menu-item">INBOX <span class="badge">5</span></div>
+      <div class="menu-item">SENT</div>
+      <div class="menu-item">DRAFT <span class="badge">2</span></div>
+      <div class="menu-item">SPAN <span class="badge">3</span></div>
+      <div class="menu-item">TRASH</div>
+      <div class="menu-item">MESSAGE <span class="badge">2</span></div>
+      <div class="menu-item">TAGS</div>
+
+      <div class="sidebar-footer">
+        <i class="fa-solid fa-power-off"></i>
+        <i class="fa-solid fa-gear"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="email-list">
+    <div class="email-nav">
+      <span>All</span>
+      <span>Most Recent</span>
+      <span>Unread</span>
+    </div>
+    <!-- Updated email items with right-aligned date -->
+    <div class="email-item"><span class="date">10:24 PM</span><div class="subject">Kenil Bhavsar</div><div class="preview">My Amazing trip of australia!</div></div>
+    <div class="email-item"><span class="date">8th Dec</span><div class="subject">Kate Brooke</div><div class="preview">Welcome to our Newsletter!</div></div>
+    <div class="email-item"><span class="date">7th Dec</span><div class="subject">Ken Shamroc</div><div class="preview">Best Customers Get Free Koozie</div></div>
+    <div class="email-item"><span class="date">4th Dec</span><div class="subject">Refco Financial Services</div><div class="preview">Final reminder for complimentary entry</div></div>
+    <div class="email-item"><span class="date">1st Dec</span><div class="subject">AXIS Bank</div><div class="preview">Monthly Statement</div></div>
+    <div class="email-item"><span class="date">29th Nov</span><div class="subject">Bill Stainer</div><div class="preview">Spangler Candy Case Study</div></div>
+    <div class="email-item"><span class="date">29th Nov</span><div class="subject">Stephan Bernard</div><div class="preview">eCommerce Data to Grow Revenue</div></div>
+    <div class="email-item"><span class="date">28th Nov</span><div class="subject">john.smith@gmail.com</div><div class="preview">Nice trip of Australia</div></div>
+    <div class="email-item"><span class="date">26th Nov</span><div class="subject">Maria Wilson</div><div class="preview">Maximize holidays with big spenders</div></div>
+    <div class="email-item"><span class="date">21st Nov</span><div class="subject">Vince William</div><div class="preview">2013 Retention Marketing Report</div></div>
+    <div class="email-item"><span class="date">9th Nov</span><div class="subject">Frank Cook</div><div class="preview">Download the Case Study Today!</div></div>
+    <div class="email-item"><span class="date">1st Nov</span><div class="subject">Steven Fleming</div><div class="preview">Reduce Opens with Subject Lines</div></div>
+  </div>
+
+  <!-- Section 3 -->
+   <div class="email-content">
+    <div class="email-toolbar">
+      <div>
+        <i class="fas fa-arrow-left" style="font-size:12px;"></i>
+        <i class="fas fa-arrow-right" style="font-size:12px;"></i>
+        <i class="fas fa-reply" style="font-size:12px;"></i>
+        <i class="fas fa-times" style="font-size:12px;"></i>
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Your keyword...">
+        <i class="fas fa-search"></i>
+      </div>
+    </div>
+
+    <div class="email-content-holder">
+      <img src="https://via.placeholder.com/600x400" alt="email.img">
+      <div class="email-content-holder-name">
+        <h5>Kenil Bhavsar</h5>
+        <p>love with UI/GUI/UX</p>
+      </div>
+      <div class="email-content-australiya">
+        <h3>My Amazing trip of australia!</h3>
+        <p>Lorem ipsum dolor sit.</p>
+      </div>
+      <p class="date">25 November 2023 | 10:24 PM</p>
+    </div>
+
+    <div class="email-text">
+      <h5>Hi Eric,</h5>
+      <h4>There are things I love and hate about Aussie food.</h4>
+      <p>Being American, I loathe Australian hamburgers and lack of quality Mexican food. I love the amount of Asian restaurants
+available in the cities, and you can take me out for a pub dinner (schnitzel) any day of the week My fascination with Australia
+started young and was probably enhanced as a tween when I fell in love with Silverchair. I always thought it sounded like an
+exotic place to travel, and you never meet an Aussie traveling that doesn't love their home country.</h4>
+      </p>
+      <p>Thank you..</p>
+      <h6>Kenil Bhavsar</h6>
+    
+  </div>
+<div class="email-Attachment">
+  <p>Attachment :<br>my-photo.jpg I australia-trip.ppt</p>
+</div>
+   <!-- Reply Section at Bottom -->
+<div class="reply-section">
+  <textarea placeholder="It's really amazing. I want to know more about it...!!"></textarea>
+  <button>Send</button>
+</div>
+
+</body>
+</html>
